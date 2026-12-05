@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1020,50:1d3b8b,100:14b8a6&height=190&section=header&text=Miheer%20Parasnis&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Embedded%20systems%20%C2%B7%20iOS%20%C2%B7%20Applied%20AI%20%C2%B7%20Geospatial%20data&descSize=17&descAlignY=60" alt="Miheer Parasnis" />
 
 <a href="https://github.com/miheerparasnis-max">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=14B8A6&center=true&vCenter=true&width=760&lines=Evidence-first+engineering+for+safety+and+accessibility;NASA+NISAR+%2B+OPERA+radar+pipelines+in+Python;BLE+firmware+%E2%86%92+SwiftUI+%E2%86%92+alert+backend;Software+that+refuses+to+overclaim" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=14B8A6&center=true&vCenter=true&width=760&lines=NASA+Space+Apps+2026+winner+%C2%B7+TerraGauge;4x+hackathon+winner+%C2%B7+2nd+of+1%2C000%2B+at+Veritas+AI;BLE+firmware+%E2%86%92+SwiftUI+%E2%86%92+alert+backend;Software+that+refuses+to+overclaim" alt="Typing intro" />
 </a>
 
 <br/>
@@ -16,26 +16,72 @@
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/miheer-parasnis-82298b402)
 
+<br/>
+
+<table>
+  <tr>
+    <td align="center"><b>4x</b><br/><sub>hackathon wins</sub></td>
+    <td align="center"><b>2nd / 1,000+</b><br/><sub>Veritas AI, 75+ countries</sub></td>
+    <td align="center"><b>40,336</b><br/><sub>ICU stays evaluated<br/>(Septris)</sub></td>
+    <td align="center"><b>10,580</b><br/><sub>radar cells analyzed<br/>(TerraGauge)</sub></td>
+    <td align="center"><b>2</b><br/><sub>iOS apps shipped</sub></td>
+  </tr>
+</table>
+
 </div>
 
 ---
 
 ## About
 
-I am a high school builder in Houston working at the boundary between hardware, mobile software, and data systems. My projects start from a concrete problem (outdoor workers in extreme heat, land subsidence under a flood-prone city, previewing art on a real wall) and are built around one rule: **the software must state exactly what its evidence supports, and nothing more.**
+I am a high school builder in Houston working at the boundary between hardware, mobile software, and data systems. My projects start from a concrete problem (outdoor workers in extreme heat, ICU nurses with five chart reviews per shift, land subsidence under a flood-prone city, families rebuilding after a hurricane) and are built around one rule: **the software must state exactly what its evidence supports, and nothing more.**
 
-That rule shows up in the code. TerraGauge withholds a subsidence rate when the radar network has no loop closure, and Thermyx's README says it is a supervised prototype, not a medical device.
+That rule shows up in the code. TerraGauge withholds a subsidence rate when the radar network has no loop closure. Septris is evaluated against leakage-tested, cross-hospital baselines and labeled research-only. Thermyx's README says it is a supervised prototype, not a medical device.
+
+---
+
+## Awards
+
+| Award | Project | Context |
+|---|---|---|
+| **Galactic Problem Solver**, NASA Space Apps Challenge 2026 | TerraGauge | Global NASA challenge on Earth and space data |
+| **Best Use of Science**, NASA Space Apps 2026, Houston Local Award | TerraGauge | Local award |
+| **2nd Place**, Veritas AI International High School Hackathon | Septris | 2nd of 1,000+ projects, 75+ countries (top 0.2%) |
+| **2nd Place Overall**, IceHacks 2026 | Septris | 756 registered student participants |
+| **2nd Place**, DSH Hacks V2, AI x Healthcare | Upright | 2nd of 285 projects, 1,278 participants, 87 countries (top 0.7%) |
+| **Tin Computer Growth Plan**, DSH Hacks V2 | Upright | Sponsor prize |
+| **AIME Qualifier** | AMC 10A 109.5, AMC 10B 114 | Mathematical Association of America, 2026 |
+| **Congressional Award, Bronze Certificate** | Aug 2026 | The Congressional Award Foundation |
+| **Smiti Gandhi Research Star Award** | Feb 2026 | Science and Engineering Fair of Houston |
 
 ---
 
 ## Selected work
 
-| Project | Domain | Stack | Status |
+| Project | What it is | Stack | Links |
 |---|---|---|---|
-| [**TerraGauge Houston**](https://github.com/miheerparasnis-max/TerraGauge-Houston) | Geospatial, InSAR, GNSS | Python, React, Vite, TypeScript, MapLibre | Provisional build, reference region unreviewed |
-| [**Thermyx**](https://github.com/Thermyx/Thermyx) | Embedded, BLE, iOS, backend | XIAO ESP32-C3, Swift, SwiftUI, Node, SQLite | Supervised prototype |
-| [**WallView**](https://github.com/miheerparasnis-max/WallView) | AR | Swift, ARKit | Prototype |
-| **Wayfare** | iOS screen-time control | Swift | Private development |
+| **TerraGauge Houston** | Evidence-first land-motion monitoring from NASA NISAR, OPERA and GPS | Python, React, MapLibre | [Repo](https://github.com/miheerparasnis-max/TerraGauge-Houston) |
+| **Thermyx** | BLE smart insole and iOS app for outdoor workers in heat | ESP32-C3, Swift, Node | [Repo](https://github.com/Thermyx/Thermyx) · [Waitlist](https://thermyx.web.app/) |
+| **Septris** | ICU sepsis chart-review ranking queue | LightGBM, recurrent neural network | [Live demo](https://septris.vercel.app) |
+| **BayouBridge** | Bilingual AI disaster-recovery platform for Houston families | Claude multi-agent workflow, 3D interface | Co-developed with teammates |
+| **Upright** | Phone-based fall-risk screening prototype for older adults | Smartphone-native | Devpost submission |
+| **WallView** | AR app for previewing wall art at true scale | Swift, ARKit | [![App Store](https://img.shields.io/badge/App_Store-WallView-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/app/id6796581466) · [Repo](https://github.com/miheerparasnis-max/WallView) |
+| **Wayfare** | Gamified screen-time control: unlock apps by completing real-world quests | Swift, SwiftUI, Supabase | [Product Hunt](https://www.producthunt.com/products/wayfare-earn-your-screen-time) |
+
+```mermaid
+timeline
+    title 2026 build log
+    Jun to Aug : WallView shipped to the App Store
+               : UT Dallas research internship
+    Jul to Aug : Wayfare built end to end
+    Sep : Thermyx founded
+        : Westside FBLA chapter founded
+    Oct to Nov : Hemphill Commons civic proposal
+    Nov : Septris, Upright, BayouBridge, TerraGauge
+        : Veritas AI and IceHacks 2nd place
+        : NASA Space Apps awards
+    Dec : Sable, mixed-reality aid for CVI
+```
 
 ---
 
@@ -43,7 +89,7 @@ That rule shows up in the code. TerraGauge withholds a subsidence rate when the 
 
 > Which Houston zones should be investigated first for ground motion, and exactly why?
 
-An evidence-first monitoring-priority system. It fuses NASA NISAR line-of-sight radar, historic OPERA Sentinel-1 displacement, HoustonNet GPS, USGS groundwater and extensometer records, and FEMA flood zones into 1 km cells, then ranks them with transparent rules and a confidence label.
+An evidence-first monitoring-priority system. It fuses NASA NISAR line-of-sight radar, historic OPERA Sentinel-1 displacement, HoustonNet GPS, USGS groundwater and extensometer records, and FEMA flood zones into 1 km cells, then ranks them with transparent rules and a confidence label. It won **Galactic Problem Solver** and **Best Use of Science (Houston Local)** at NASA Space Apps 2026.
 
 ```mermaid
 flowchart LR
@@ -65,7 +111,7 @@ flowchart LR
 - **Structural integrity gate.** Every compact pair artifact must pass checks for duplicate cell IDs, out-of-bounds coordinates, missing atmospheric correction flags, malformed dates, and dominant-connected-component membership before it can be joined to any context.
 - **No double correction.** NISAR GUNW products already carry wet, hydrostatic, and ionospheric corrections, and the artifacts preserve those flags so a correction is never applied twice.
 - **Provenance everywhere.** `/v1/data-ledger` serves versioned manifest records with source filenames, checksums, parameters, and limitations.
-- **Bug found and fixed in review.** The OPERA water mask is `0 = water, 1 = land`, and an early adapter treated `> 0` as water, so nearly every cell read as 100% water. The fix is in `backend/ingestion/opera.py` with a correction script for derived artifacts. A second fix: NISAR values were never re-referenced, which would have turned a frame-wide ~20 mm offset into false "signals."
+- **Bug found and fixed in review.** The OPERA water mask is `0 = water, 1 = land`, and an early adapter treated `> 0` as water, so nearly every cell read as 100% water. A second fix: NISAR values were never re-referenced, which would have turned a frame-wide ~20 mm offset into false "signals."
 
 **Measured results (provisional, reference unreviewed)**
 
@@ -103,11 +149,34 @@ python3 -m backend.ingestion.cli temporal-network-diagnostic out.json pair_*.jso
 
 ---
 
+## Septris
+
+> Nurses do not lack data. They lack time. Who should they check first?
+
+An AI review queue that ranks ICU beds by sepsis risk so that a nurse with only five in-depth chart reviews per shift looks at the right patients. **2nd place at the Veritas AI International High School Hackathon (1,000+ projects, 75+ countries) and 2nd place overall at IceHacks 2026.**
+
+```mermaid
+flowchart LR
+  H[Hourly ICU stay data] --> L[LightGBM model]
+  H --> N[Recurrent neural network<br/>reads the stay hour by hour]
+  L --> B[Blended risk score]
+  N --> B
+  B --> Q[Ranked bed queue]
+  Q --> R[Top 5 charts reviewed per shift]
+```
+
+- **Budgeted decision framing.** The evaluation is a simulated 20-bed ICU with a fixed review budget, compared against random review, SIRS, and a NEWS-inspired baseline.
+- **Honest evaluation.** Pre-registered, leakage-tested, cross-hospital evaluation on 40,336 real, de-identified ICU stays.
+- **Result.** About 2x as many sepsis cases flagged 6 to 12 hours before onset as random review, using the same 5 reviews.
+- **Safety scope.** Retrospective research prototype only, not deployed and not medical advice.
+
+---
+
 ## Thermyx
 
 > A BLE smart insole for outdoor workers in Houston heat.
 
-The insole reads foot temperature, pressure, and motion, can heat or cool within safety limits, and feeds an iPhone app plus a two-phone safety demo backend.
+The insole reads foot temperature, pressure, and motion, can heat or cool within safety limits, and feeds an iPhone app plus a two-phone safety demo backend. Submitted to the **Congressional App Challenge 2026 (Texas District 07)**.
 
 ```mermaid
 flowchart LR
@@ -128,11 +197,73 @@ flowchart LR
 
 ---
 
-## Other builds
+## BayouBridge
 
-- **WallView:** ARKit app for previewing artwork on a real wall using the device camera and photo library.
-- **Septris:** ICU sepsis chart-review ranking project that placed 2nd at the Veritas AI Hackathon.
-- **Wayfare:** iOS screen-time control app in private development.
+> Helping Houston families and caseworkers turn hurricane and flood paperwork into next steps.
+
+- **Multi-agent workflow** built with Claude, with evidence-linked document extraction and deterministic rules that surface possible assistance pathways.
+- **Bilingual** English and Spanish throughout.
+- **Human in the loop.** Approval safeguards keep every high-stakes submission under explicit human control.
+- **79 automated tests** covering the core workflows, plus an interactive 3D interface.
+
+---
+
+## Shipped apps
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### WallView
+AR app that previews wall art at true scale before installation.
+
+- Swift, ARKit, spatial-measurement system
+- 100+ first-time downloads and 4,500+ impressions
+- Designed during a State Farm-supported research internship at the University of Texas at Dallas
+
+[![App Store](https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/app/id6796581466)
+
+</td>
+    <td width="50%" valign="top">
+
+### Wayfare
+Locks distracting apps by default. You unlock them by completing a real-world quest, and a companion creature grows with the habit.
+
+- Swift, SwiftUI, Supabase
+- 176-quest content system, onboarding, app-blocking mechanics
+- 2,000+ impressions and 50+ first-time downloads
+
+[![Product Hunt](https://img.shields.io/badge/Product_Hunt-Wayfare-DA552F?style=for-the-badge&logo=producthunt&logoColor=white)](https://www.producthunt.com/products/wayfare-earn-your-screen-time)
+
+</td>
+  </tr>
+</table>
+
+---
+
+## Finance and policy work
+
+- **Alpha Pack Capital** (Wharton Global High School Investment Competition entry). Led equity research for a goals-based $300K portfolio, 70/30 equities and Treasuries. Screened 56 companies with a revenue-weighted Client Alignment Index (54 for holdings vs. 33 for rejected names). Built a Python Monte Carlo engine with 10,000 bootstrapped paths over 2007 to 2026, showing a 93.7% probability of funding ten $50K payouts.
+- **Starbucks (SBUX) short thesis** (Capital Investments at Berkeley Stock Pitch Competition). $88 price target, 17% downside. Consensus requires a 20.9% EBITDA margin, above the company's historical peak, and the reverse DCF shows the $106 price implies 4.6% perpetual growth. Built a 10-year DCF, reverse DCF, trading comps, precedent transactions, and an EBITDA bridge from FactSet and SEC data.
+- **77077 Youth Safety Compact.** Policy case brief for a youth overdose-prevention network starting at Westside High School and designed to scale across Houston's Energy Corridor, using Harris County and CDC data.
+- **The Hemphill Commons: The Inform.** Led the product mockup for a source-linked local-news platform after a Texas county newspaper closed, with a three-year nonprofit implementation plan (civic-innovation prototype, not launched).
+
+---
+
+## Leadership and experience
+
+| Role | Organization | Focus |
+|---|---|---|
+| Co-Founder and Technical Lead | **Sable** | Mixed-reality system that reduces visual clutter for people with cerebral visual impairment, using depth-based spatial masking and real-time stabilization |
+| Co-Founder and CEO | **Thermyx** | Smart insole for heat-risk awareness; product strategy, sensor integration, mobile app |
+| Founder and Executive Director | **Build Forward** | Student-led civic technology organization and fellowship |
+| Researcher | **AI Youth Global Organization** | Sheaf neural networks and physics-informed machine learning, Materials Science Team |
+| AI Scholar | **Veritas AI** | Merit scholarship after the hackathon, machine learning and computer vision |
+| Fellow | **Civics Unplugged** | 16-week civic-innovation program |
+| Founder and President | **FBLA, Westside High School** | Entrepreneurship and finance pathways at a 2,500+ student school |
+| Ambassador | **USA AI Olympiad** | Founded Westside's chapter |
+| Teen Volunteer, Juror and Attorney | **City of Houston Teen Court** | Real juvenile cases alongside Municipal Court judges |
+| Goalkeeper | **MLS NEXT, Houston Rangers FC U16** | Qualified for the 2026 MLS NEXT Fest Generation adidas Cup Qualifiers |
 
 ---
 
@@ -140,18 +271,18 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=swift,python,ts,js,react,vite,nodejs,sqlite,firebase,arduino,git,figma&theme=dark" alt="Skills" />
+<img src="https://skillicons.dev/icons?i=swift,python,ts,js,react,vite,nodejs,sqlite,supabase,vercel,arduino,git,figma&theme=dark" alt="Skills" />
 
 </div>
 
 | Area | Working knowledge |
 |---|---|
 | Embedded | ESP32-C3, BLE GATT notifications, thermistors, FSR sensors, versioned binary protocols |
-| Mobile | Swift, SwiftUI, ARKit, MVVM, XCTest, XcodeGen |
-| Backend | Node, SQLite, Python APIs, REST design, one-time pairing and consent flows |
+| Mobile | Swift, SwiftUI, ARKit, MVVM, XCTest, XcodeGen, App Store release |
+| Backend | Node, SQLite, Supabase, Python APIs, REST design, consent flows |
+| Machine learning | LightGBM, recurrent neural networks, ranking under a review budget, leakage-tested evaluation, Claude multi-agent workflows |
 | Geospatial | InSAR (NISAR GUNW, OPERA DISP-S1), GNSS, HDF5 and NetCDF, EPSG projections, MapLibre |
-| Data | NumPy, least-squares fitting, held-out validation, provenance manifests |
-| Practice | Unit tests, CI, honest limitation statements, consent-first design |
+| Finance | DCF and reverse DCF, comps, Monte Carlo portfolio simulation, FactSet and SEC filings |
 
 ---
 
@@ -161,13 +292,14 @@ flowchart LR
 2. Make failure modes loud: withhold the number instead of guessing it.
 3. Keep provenance next to every derived value.
 4. Treat safety behavior as invariants that tests enforce.
-5. Disclose AI assistance in the repo, and verify and own every claim.
+5. Keep a human in the loop on high-stakes decisions.
+6. Disclose AI assistance in the repo, and verify and own every claim.
 
 ---
 
 <div align="center">
 
-**Currently exploring:** climate-resilience data tools and assistive technology grounded in real user needs.
+**Currently exploring:** assistive mixed reality for cerebral visual impairment, climate-resilience data tools, and physics-informed machine learning.
 
 [LinkedIn](https://www.linkedin.com/in/miheer-parasnis-82298b402) · [Email](mailto:miheerparasnis@gmail.com)
 
